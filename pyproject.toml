@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]          # for the licence expression below (PEP 639)
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torchregularizer"
+version = "0.3.3"
+description = "Regularization for PyTorch behind one interface, with the tools to tell whether it helped"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Feng Gao" }]
+keywords = [
+    "pytorch", "regularization", "dropout", "dropconnect", "stochastic depth", "mixup",
+    "sharpness-aware minimization", "consistency regularization", "generalization", "deep learning",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# The only requirement.
+dependencies = ["torch>=2.0"]
+
+[project.optional-dependencies]
+# Only the tests use these, to compare numbers with the reference implementations; a test whose
+# package is missing is skipped.
+test = ["torchvision", "timm", "scipy"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120

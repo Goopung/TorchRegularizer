@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TorchRegularizer: regularization for PyTorch, and the tools to tell whether it helped"
+type: software
+version: 0.3.3
+license: MIT
+authors:
+  - name: "Feng Gao"
+keywords:
+  - PyTorch
+  - regularization
+  - dropout
+  - DropConnect
+  - generalization
