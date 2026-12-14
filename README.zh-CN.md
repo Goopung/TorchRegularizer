@@ -1,4 +1,6 @@
 # TorchRegularizer
+[![PyPI version](https://img.shields.io/pypi/v/torchregularizer.svg)](https://pypi.org/project/torchregularizer/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/torchregularizer.svg)](https://pypi.org/project/torchregularizer/)
 
 PyTorch 正则化工具箱。收了 91 张方法卡片，也写了一套工具来检查这些方法到底有没有用。
 
@@ -24,6 +26,22 @@ DropPath 用的是四张图组成的 mini-batch；Mixup 和 CutMix 混入的是�
 所以，先给它找个公平的对手，再看门控学到了什么。详见[结构分析](#门控到底学到了什么)。
 
 ## Installation
+
+## 安装
+
+TorchRegularizer 现已发布至 [PyPI](https://pypi.org/project/torchregularizer/)，可直接通过 pip 安装：
+
+```bash
+pip install torchregularizer
+```
+
+更新至最新版本：
+
+```bash
+pip install --upgrade torchregularizer
+```
+
+也可以在项目根目录下从源码安装：
 
 ```
 pip install .
