@@ -30,6 +30,22 @@ Before giving the gate credit, let's give the baseline a fair shot.
 
 ## Installation
 
+
+TorchRegularizer is now available on [PyPI](https://pypi.org/project/torchregularizer/).
+Install it directly with pip:
+
+```bash
+pip install torchregularizer
+```
+
+To upgrade to the latest release:
+
+```bash
+pip install --upgrade torchregularizer
+```
+
+For development or installation from source, run the following from the project directory:
+
 ```
 pip install .
 ```
