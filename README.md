@@ -1,4 +1,6 @@
 # TorchRegularizer
+[![PyPI version](https://img.shields.io/pypi/v/torchregularizer.svg)](https://pypi.org/project/torchregularizer/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/torchregularizer.svg)](https://pypi.org/project/torchregularizer/)
 
 Regularization for PyTorch, with a few tools to check whether it actually helps.
 
