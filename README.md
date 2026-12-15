@@ -663,7 +663,7 @@ run `python tools/make_figures.py` (requires matplotlib and Pillow).
 - **ASAM** — Kwon et al. (2021). [ASAM: Adaptive Sharpness-Aware Minimization for Scale-Invariant Learning of Deep Neural Networks](https://arxiv.org/abs/2102.11600). *ICML*.
 - **GSAM** — Zhuang et al. (2022). [Surrogate Gap Minimization Improves Sharpness-Aware Training](https://arxiv.org/abs/2203.08065). *ICLR*.
 - **Friendly SAM** — Li et al. (2024). [Friendly Sharpness-Aware Minimization](https://arxiv.org/abs/2403.12350). *CVPR*.
-
+</details>
 
 ## License
 
