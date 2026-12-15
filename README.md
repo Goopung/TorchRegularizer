@@ -509,6 +509,162 @@ Six runnable scripts in `examples/`. All use synthetic data and finish in second
 The figures in this README were generated with TorchRegularizer itself. To regenerate them,
 run `python tools/make_figures.py` (requires matplotlib and Pillow).
 
+## References
+
+<details>
+<summary><b>Classical stochastic regularization</b></summary>
+
+- **Dropout / Gaussian Dropout / MaxNorm** — Srivastava et al. (2014). [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](https://jmlr.org/papers/v15/srivastava14a.html). *JMLR*.
+- **DropConnect** — Wan et al. (2013). [Regularization of Neural Networks using DropConnect](https://proceedings.mlr.press/v28/wan13.html). *ICML*.
+- **Fast Dropout** — Wang and Manning (2013). [Fast Dropout Training](https://proceedings.mlr.press/v28/wang13a.html). *ICML*.
+- **Gaussian noise** — Bishop (1995). [Training with Noise is Equivalent to Tikhonov Regularization](https://doi.org/10.1162/neco.1995.7.1.108). *Neural Computation*.
+- **Spatial Dropout** — Tompson et al. (2015). [Efficient Object Localization Using Convolutional Networks](https://openaccess.thecvf.com/content_cvpr_2015/html/Tompson_Efficient_Object_Localization_2015_CVPR_paper.html). *CVPR*.
+- **Alpha Dropout / Feature Alpha Dropout** — Klambauer et al. (2017). [Self-Normalizing Neural Networks](https://arxiv.org/abs/1706.02515). *NeurIPS*.
+- **Monte Carlo Dropout** — Gal and Ghahramani (2016). [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://proceedings.mlr.press/v48/gal16.html). *ICML*.
+- **Mixout** — Lee, Cho and Kang (2020). [Mixout: Effective Regularization to Finetune Large-scale Pretrained Language Models](https://arxiv.org/abs/1909.11299). *ICLR*.
+
+</details>
+
+<details>
+<summary><b>Adaptive stochastic regularization</b></summary>
+
+- **Standout** — Ba and Frey (2013). [Adaptive Dropout for Training Deep Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2013/hash/7b5b23f4aadf9513306bcd59afb6e4c9-Abstract.html). *NeurIPS*.
+- **Nested Dropout** — Rippel, Gelbart and Adams (2014). [Learning Ordered Representations with Nested Dropout](https://arxiv.org/abs/1402.0915). *ICML*.
+- **Variational Dropout** — Kingma, Salimans and Welling (2015). [Variational Dropout and the Local Reparameterization Trick](https://arxiv.org/abs/1506.02557). *NeurIPS*.
+- **Evolutional Dropout** — Li, Gong and Yang (2016). [Improved Dropout for Shallow and Deep Learning](https://arxiv.org/abs/1602.02220). *NeurIPS*.
+- **Sparse Variational Dropout** — Molchanov, Ashukha and Vetrov (2017). [Variational Dropout Sparsifies Deep Neural Networks](https://proceedings.mlr.press/v70/molchanov17a.html). *ICML*.
+- **Concrete Dropout** — Gal, Hron and Kendall (2017). [Concrete Dropout](https://arxiv.org/abs/1705.07832). *NeurIPS*.
+- **Information Dropout** — Achille and Soatto (2018). [Information Dropout: Learning Optimal Representations Through Noisy Computation](https://arxiv.org/abs/1611.01353). *IEEE TPAMI*.
+- **L0 regularization** — Louizos, Welling and Kingma (2018). [Learning Sparse Neural Networks through L₀ Regularization](https://arxiv.org/abs/1712.01312). *ICLR*.
+- **Beta-Bernoulli Dropout** — Lee et al. (2018). [Adaptive Network Sparsification with Dependent Variational Beta-Bernoulli Dropout](https://arxiv.org/abs/1805.10896). *arXiv*.
+- **Guided Dropout** — Keshari, Singh and Vatsa (2019). [Guided Dropout](https://doi.org/10.1609/aaai.v33i01.33014065). *AAAI*.
+- **Targeted Dropout** — Gomez et al. (2019). [Learning Sparse Networks Using Targeted Dropout](https://arxiv.org/abs/1905.13678). *arXiv*.
+- **Advanced Dropout** — Xie et al. (2022). [Advanced Dropout: A Model-Free Methodology for Bayesian Dropout Optimization](https://doi.org/10.1109/TPAMI.2021.3083089). *IEEE TPAMI* (online 2021).
+- **SoftDropConnect** — Lyu, Whitlow and Wang (2022). [SoftDropConnect (SDC) -- Effective and Efficient Quantification of the Network Uncertainty in Deep MR Image Analysis](https://arxiv.org/abs/2201.08418). *arXiv*.
+- **Dynamic DropConnect** — Yang and Chen (2025). [Dynamic DropConnect: Enhancing Neural Network Robustness through Adaptive Edge Dropping Strategies](https://arxiv.org/abs/2502.19948). *PAKDD*.
+- **Layer-adaptive Dropout** — Xu et al. (2025). [Adaptive Dropout: Unleashing Dropout across Layers for Generalizable Image Super-Resolution](https://arxiv.org/abs/2506.12738). *arXiv version*.
+- **FreeGate (estimator background)** — Bengio, Léonard and Courville (2013). [Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation](https://arxiv.org/abs/1308.3432). *arXiv*. FreeGate itself is a generic control, not a published method.
+
+</details>
+
+<details>
+<summary><b>Structured masks and stochastic depth</b></summary>
+
+- **Stochastic Depth / DropPath** — Huang et al. (2016). [Deep Networks with Stochastic Depth](https://arxiv.org/abs/1603.09382). *ECCV*.
+- **Swapout** — Singh, Hoiem and Forsyth (2016). [Swapout: Learning an Ensemble of Deep Architectures](https://arxiv.org/abs/1605.06465). *NeurIPS*.
+- **Shake-Shake** — Gastaldi (2017). [Shake-Shake Regularization](https://arxiv.org/abs/1705.07485). *arXiv*.
+- **Adversarial Dropout** — Park et al. (2018). [Adversarial Dropout for Supervised and Semi-Supervised Learning](https://arxiv.org/abs/1707.03631). *AAAI*.
+- **DropBlock** — Ghiasi, Lin and Le (2018). [DropBlock: A Regularization Method for Convolutional Networks](https://arxiv.org/abs/1810.12890). *NeurIPS*.
+- **ShakeDrop** — Yamada et al. (2019). [ShakeDrop Regularization for Deep Residual Learning](https://arxiv.org/abs/1802.02375). *IEEE Access*.
+- **Spectral Dropout** — Khan, Hayat and Porikli (2019). [Regularization of Deep Neural Networks with Spectral Dropout](https://arxiv.org/abs/1711.08591). *Neural Networks*.
+- **LayerDrop** — Fan, Grave and Joulin (2020). [Reducing Transformer Depth on Demand with Structured Dropout](https://arxiv.org/abs/1909.11556). *ICLR*.
+- **MaxDropout** — Santos et al. (2020). [MaxDropout: Deep Neural Network Regularization Based on Maximum Output Values](https://arxiv.org/abs/2007.13723). *arXiv version*.
+- **Locked Dropout** — see Gal and Ghahramani (2016) and Merity et al. (2018) under recurrent networks.
+
+</details>
+
+<details>
+<summary><b>Transformer regularization</b></summary>
+
+- **DropAttention** — Lin et al. (2019). [DropAttention: A Regularization Method for Fully-Connected Self-Attention Networks](https://arxiv.org/abs/1907.11065). *arXiv*.
+- **Scheduled DropHead** — Zhou et al. (2020). [Scheduled DropHead: A Regularization Method for Transformer Models](https://aclanthology.org/2020.findings-emnlp.178/). *Findings of EMNLP*.
+- **DropKey** — Li et al. (2023). [DropKey for Vision Transformer](https://arxiv.org/abs/2208.02646). *CVPR*.
+- **PatchDropout** — Liu et al. (2023). [PatchDropout: Economizing Vision Transformers Using Patch Dropout](https://arxiv.org/abs/2208.07220). *WACV*.
+- **Explicit Dropout** — Agrawal, Oleksiienko and Iosifidis (2026). [Explicit Dropout: Deterministic Regularization for Transformer Architectures](https://arxiv.org/abs/2604.20505). *arXiv*.
+
+</details>
+
+<details>
+<summary><b>Recurrent network regularization</b></summary>
+
+- **Variational RNN / Locked Dropout** — Gal and Ghahramani (2016). [A Theoretically Grounded Application of Dropout in Recurrent Neural Networks](https://arxiv.org/abs/1512.05287). *NeurIPS*.
+- **Recurrent Dropout** — Semeniuta, Severyn and Barth (2016). [Recurrent Dropout without Memory Loss](https://arxiv.org/abs/1603.05118). *COLING*.
+- **Zoneout** — Krueger et al. (2017). [Zoneout: Regularizing RNNs by Randomly Preserving Hidden Activations](https://arxiv.org/abs/1606.01305). *ICLR*.
+- **Activation Regularization** — Merity, McCann and Socher (2017). [Revisiting Activation Regularization for Language RNNs](https://arxiv.org/abs/1708.01009). *arXiv*.
+- **WeightDrop / Embedding Dropout / AR / TAR** — Merity, Keskar and Socher (2018). [Regularizing and Optimizing LSTM Language Models](https://arxiv.org/abs/1708.02182). *ICLR*.
+
+</details>
+
+<details>
+<summary><b>Graph neural network regularization</b></summary>
+
+- **DropEdge** — Rong et al. (2020). [DropEdge: Towards Deep Graph Convolutional Networks on Node Classification](https://arxiv.org/abs/1907.10903). *ICLR*.
+- **DropNode** — Feng et al. (2020). [Graph Random Neural Networks for Semi-Supervised Learning on Graphs](https://arxiv.org/abs/2005.11079). *NeurIPS*.
+- **DropGNN** — Papp et al. (2021). [DropGNN: Random Dropouts Increase the Expressiveness of Graph Neural Networks](https://arxiv.org/abs/2111.06283). *NeurIPS*.
+- **DropMessage** — Fang et al. (2023). [DropMessage: Unifying Random Dropping for Graph Neural Networks](https://arxiv.org/abs/2204.10037). *AAAI*.
+
+</details>
+
+<details>
+<summary><b>Data-level regularization</b></summary>
+
+- **Cutout** — DeVries and Taylor (2017). [Improved Regularization of Convolutional Neural Networks with Cutout](https://arxiv.org/abs/1708.04552). *arXiv*.
+- **Hide-and-Seek** — Singh and Lee (2017). [Hide-and-Seek: Forcing a Network to be Meticulous for Weakly-Supervised Object and Action Localization](https://arxiv.org/abs/1704.04232). *ICCV*.
+- **Mixup** — Zhang et al. (2018). [mixup: Beyond Empirical Risk Minimization](https://arxiv.org/abs/1710.09412). *ICLR*.
+- **Manifold Mixup** — Verma et al. (2019). [Manifold Mixup: Better Representations by Interpolating Hidden States](https://arxiv.org/abs/1806.05236). *ICML*.
+- **CutMix** — Yun et al. (2019). [CutMix: Regularization Strategy to Train Strong Classifiers with Localizable Features](https://arxiv.org/abs/1905.04899). *ICCV*.
+- **Cutoff** — Shen et al. (2020). [A Simple but Tough-to-Beat Data Augmentation Approach for Natural Language Understanding and Generation](https://arxiv.org/abs/2009.13818). *arXiv version*.
+
+</details>
+
+<details>
+<summary><b>Regularization schedules</b></summary>
+
+- **Early regularization** — Golatkar, Achille and Soatto (2019). [Time Matters in Regularizing Deep Networks: Weight Decay and Data Augmentation Affect Early Learning Dynamics, Matter Little Near Convergence](https://arxiv.org/abs/1905.13277). *NeurIPS*.
+- **Depth-dependent stochastic depth** — Huang et al. (2016). See *Deep Networks with Stochastic Depth* above.
+- **Conditional Dropout with Dynamic Regularization** — Aykaç et al. (2026). [Enhanced Convolutional Neural Networks by Using Adaptive Conditional Dropout with Dynamic Regularization](https://doi.org/10.1038/s41598-026-47812-z). *Scientific Reports*, 16, 23992.
+
+</details>
+
+<details>
+<summary><b>Weight penalties and constraints</b></summary>
+
+- **L1** — Tibshirani (1996). [Regression Shrinkage and Selection via the Lasso](https://doi.org/10.1111/j.2517-6161.1996.tb02080.x). *JRSS B*.
+- **L2** — Hoerl and Kennard (1970). [Ridge Regression: Biased Estimation for Nonorthogonal Problems](https://doi.org/10.1080/00401706.1970.10488634). *Technometrics*.
+- **Elastic Net** — Zou and Hastie (2005). [Regularization and Variable Selection via the Elastic Net](https://doi.org/10.1111/j.1467-9868.2005.00503.x). *JRSS B*.
+- **Group Lasso** — Yuan and Lin (2006). [Model Selection and Estimation in Regression with Grouped Variables](https://doi.org/10.1111/j.1467-9868.2005.00532.x). *JRSS B*.
+- **Parseval** — Cissé et al. (2017). [Parseval Networks: Improving Robustness to Adversarial Examples](https://proceedings.mlr.press/v70/cisse17a.html). *ICML*.
+- **Spectral Norm Penalty** — Yoshida and Miyato (2017). [Spectral Norm Regularization for Improving the Generalizability of Deep Learning](https://arxiv.org/abs/1705.10941). *arXiv*.
+- **Orthogonality Penalty** — Bansal, Chen and Wang (2018). [Can We Gain More from Orthogonality Regularizations in Training Deep Networks?](https://arxiv.org/abs/1810.09102). *NeurIPS*.
+- **L2-SP** — Li, Grandvalet and Davoine (2018). [Explicit Inductive Bias for Transfer Learning with Convolutional Networks](https://arxiv.org/abs/1802.01483). *ICML*.
+- **Input Gradient Penalty** — Ross and Doshi-Velez (2018). [Improving the Adversarial Robustness and Interpretability of Deep Neural Networks by Regularizing Their Input Gradients](https://arxiv.org/abs/1711.09404). *AAAI*.
+- **BigGAN Orthogonality** — Brock, Donahue and Simonyan (2019). [Large Scale GAN Training for High Fidelity Natural Image Synthesis](https://arxiv.org/abs/1809.11096). *ICLR*.
+- **RKHS / Spectral Projection** — Bietti et al. (2019). [A Kernel Perspective for Regularizing Deep Neural Networks](https://arxiv.org/abs/1810.00363). *ICML*.
+- **Jacobian Regularization** — Hoffman, Roberts and Yaida (2019). [Robust Learning with Jacobian Regularization](https://arxiv.org/abs/1908.02729). *arXiv*.
+- **Decoupled Weight Decay** — Loshchilov and Hutter (2019). [Decoupled Weight Decay Regularization](https://arxiv.org/abs/1711.05101). *ICLR*.
+- **Hessian Penalty** — Peebles et al. (2020). [The Hessian Penalty: A Weak Prior for Unsupervised Disentanglement](https://arxiv.org/abs/2008.10599). *ECCV*.
+
+</details>
+
+<details>
+<summary><b>Consistency losses and representation regularization</b></summary>
+
+- **DeCov** — Cogswell et al. (2016). [Reducing Overfitting in Deep Networks by Decorrelating Representations](https://arxiv.org/abs/1511.06068). *ICLR*.
+- **Pi-model / Temporal Ensembling** — Laine and Aila (2017). [Temporal Ensembling for Semi-Supervised Learning](https://arxiv.org/abs/1610.02242). *ICLR*.
+- **Confidence Penalty** — Pereyra et al. (2017). [Regularizing Neural Networks by Penalizing Confident Output Distributions](https://arxiv.org/abs/1701.06548). *arXiv*.
+- **Expectation-linear Dropout** — Ma et al. (2017). [Dropout with Expectation-linear Regularization](https://arxiv.org/abs/1609.08017). *ICLR*.
+- **Mean Teacher** — Tarvainen and Valpola (2017). [Mean Teachers Are Better Role Models: Weight-Averaged Consistency Targets Improve Semi-Supervised Deep Learning Results](https://arxiv.org/abs/1703.01780). *NeurIPS*.
+- **Fraternal Dropout** — Zolna et al. (2018). [Fraternal Dropout](https://arxiv.org/abs/1711.00066). *ICLR*.
+- **VAT** — Miyato et al. (2019). [Virtual Adversarial Training: A Regularization Method for Supervised and Semi-Supervised Learning](https://arxiv.org/abs/1704.03976). *IEEE TPAMI*.
+- **Multi-Sample Dropout** — Inoue (2019). [Multi-Sample Dropout for Accelerated Training and Better Generalization](https://arxiv.org/abs/1905.09788). *arXiv*.
+- **Flooding** — Ishida et al. (2020). [Do We Need Zero Training Loss After Achieving Zero Training Error?](https://arxiv.org/abs/2002.08709). *ICML*.
+- **R3F** — Aghajanyan et al. (2021). [Better Fine-Tuning by Reducing Representational Collapse](https://arxiv.org/abs/2008.03156). *ICLR*.
+- **R-Drop** — Liang et al. (2021). [R-Drop: Regularized Dropout for Neural Networks](https://arxiv.org/abs/2106.14448). *NeurIPS*.
+- **VICReg** — Bardes, Ponce and LeCun (2022). [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](https://arxiv.org/abs/2105.04906). *ICLR*.
+
+</details>
+
+<details>
+<summary><b>Optimization and early stopping</b></summary>
+
+- **Early Stopping** — Prechelt (1998). [Early Stopping — But When?](https://doi.org/10.1007/3-540-49430-8_3). *Neural Networks: Tricks of the Trade*.
+- **Gradient Noise** — Neelakantan et al. (2015). [Adding Gradient Noise Improves Learning for Very Deep Networks](https://arxiv.org/abs/1511.06807). *arXiv*.
+- **SAM** — Foret et al. (2021). [Sharpness-Aware Minimization for Efficiently Improving Generalization](https://arxiv.org/abs/2010.01412). *ICLR*.
+- **ASAM** — Kwon et al. (2021). [ASAM: Adaptive Sharpness-Aware Minimization for Scale-Invariant Learning of Deep Neural Networks](https://arxiv.org/abs/2102.11600). *ICML*.
+- **GSAM** — Zhuang et al. (2022). [Surrogate Gap Minimization Improves Sharpness-Aware Training](https://arxiv.org/abs/2203.08065). *ICLR*.
+- **Friendly SAM** — Li et al. (2024). [Friendly Sharpness-Aware Minimization](https://arxiv.org/abs/2403.12350). *CVPR*.
+
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
